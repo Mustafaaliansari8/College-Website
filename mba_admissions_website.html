@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBA/PGDM Admissions - Your Gateway to Success</title>
+    <link rel="icon" type="image/jpeg" href="Logo.jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <div class="logo"><img src="Logo.jpeg" alt="MBA Admissions" /></div>
+        <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#" onclick="openContactForm()">Contact Form</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Carousel Section -->
+      <section id="home" class="container">
+        <div class="hero-section">
+          <div class="carousel-container">
+            <!-- Slide 1 -->
+            <div class="carousel-slide active" onclick="openContactForm()">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDQwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNDAwIiBmaWxsPSJ1cmwoI2dyYWQxKSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZDZlZmQiLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNjYxMGYyIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+"
+                alt="MBA Success"
+              />
+              <div class="slide-overlay">
+                <div class="slide-content">
+                  <h2>Your MBA Journey Starts Here</h2>
+                  <p>Top-tier business schools are waiting for you</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide" onclick="openContactForm()">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDQwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNDAwIiBmaWxsPSJ1cmwoI2dyYWQyKSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMiIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMyOGE3NDUiLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGQ2ZWZkIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+"
+                alt="PGDM Programs"
+              />
+              <div class="slide-overlay">
+                <div class="slide-content">
+                  <h2>Premium PGDM Programs</h2>
+                  <p>Industry-focused curriculum with 100% placement</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide" onclick="openContactForm()">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDQwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNDAwIiBmaWxsPSJ1cmwoI2dyYWQzKSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNkYzM1NDUiLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZmQ3ZTEzIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+"
+                alt="Career Growth"
+              />
+              <div class="slide-overlay">
+                <div class="slide-content">
+                  <h2>Accelerate Your Career</h2>
+                  <p>Join 5000+ successful MBA graduates</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-slide" onclick="openContactForm()">
+              <img src="slide 4.jpg" alt="National MBA Opportunities" />
+              <div
+                class="slide-overlay"
+                style="
+                  background: linear-gradient(
+                    45deg,
+                    rgba(0, 0, 0, 0.3),
+                    rgba(0, 0, 0, 0.2)
+                  );
+                "
+              >
+                <div class="slide-content">
+                  <h2>National MBA Opportunities</h2>
+                  <p>
+                    Discover and connect with India's leading business schools
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-slide" onclick="openContactForm()">
+              <img src="slide 5.png" alt="Expert Guidance" />
+              <div class="slide-overlay" style="background: transparent">
+                <div class="slide-content">
+                  <h2>Expert Guidance</h2>
+                  <p>Personalized counseling for your perfect MBA match</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Indicators -->
+          <div class="carousel-indicators">
+            <span class="indicator active" onclick="goToSlide(0)"></span>
+            <span class="indicator" onclick="goToSlide(1)"></span>
+            <span class="indicator" onclick="goToSlide(2)"></span>
+            <span class="indicator" onclick="goToSlide(3)"></span>
+            <span class="indicator" onclick="goToSlide(4)"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Success Stats Section -->
+      <section class="stats-section container">
+        <h2 class="section-title">Our Success Story</h2>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" id="studentsCount">5000+</div>
+            <div class="stat-label">Students Successfully Placed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="collegesCount">50+</div>
+            <div class="stat-label">Partner Colleges & Universities</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="placementRate">98%</div>
+            <div class="stat-label">Placement Success Rate</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="experience">15+</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Colleges Section -->
+      <section class="colleges-section container">
+        <h2 class="section-title">Top MBA/PGDM Colleges - Admissions Open</h2>
+        <div class="colleges-carousel">
+          <div class="colleges-track" id="collegesTrack">
+            <!-- College 1 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.dypiu.ac.in/images/about-us/about-us.jpg"
+                  alt="DY Patil University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>DY Patil University</h3>
+              </div>
+            </div>
+
+            <!-- College 2 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://cache.careers360.mobi/media/colleges/social-media/media-gallery/45777/2022/10/4/Campus%20Entrance%20of%20ACME%20Institute%20of%20Management%20Technology%20Bareilly_Campus-View.png"
+                  alt="ACME College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>ACME School of Management</h3>
+              </div>
+            </div>
+
+            <!-- College 3 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.searchurcollege.com/exam/admin/search/gallery/college/col_1009.png"
+                  alt="IMM College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Institute of Marketing & Management</h3>
+              </div>
+            </div>
+
+            <!-- College 4 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.iesonline.co.in/colleges-image/christ-university.jpg"
+                  alt="Christ University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Christ University</h3>
+              </div>
+            </div>
+
+            <!-- College 5 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://kcmcollege.com/wp-content/uploads/2022/04/karnataka-college-of-management-kcm-bangalore.webp"
+                  alt="KCM College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>KCM College of Education</h3>
+              </div>
+            </div>
+
+            <!-- College 6 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://urbanstudy.in/wp-content/uploads/2024/09/1701752855phpw9Dl6e.jpeg"
+                  alt="Universal Business School"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Universal Business School (UBS)</h3>
+              </div>
+            </div>
+
+            <!-- College 7 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://images.shiksha.com/mediadata/images/1728553744php4bDFzA.jpeg"
+                  alt="ITM Business School"
+                />
+              </div>
+              <div class="college-info">
+                <h3>ITM Business School</h3>
+              </div>
+            </div>
+
+            <!-- College 8 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://images.shiksha.com/mediadata/images/1490008918phpxF2wwg.jpeg"
+                  alt="Jaipuria Institute"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Jaipuria Institute of Management</h3>
+              </div>
+            </div>
+
+            <!-- College 9 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.galgotiasuniversity.edu.in/public/uploads/media/ZE6Pp0UjcqM3YePbTNhicYhR1rGh2DpcnSgKbFMH.webp"
+                  alt="Galgotias University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Galgotias University</h3>
+              </div>
+            </div>
+
+            <!-- College 10 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQO79lWtbFybQPInUB2LA5z-F1uyhOzdatbg&s"
+                  alt="Bennett University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Bennett University</h3>
+              </div>
+            </div>
+
+            <!-- College 11 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://kcmcollege.com/wp-content/uploads/2022/02/bangalore-university-500x300.jpg"
+                  alt="KCM College Bangalore"
+                />
+              </div>
+              <div class="college-info">
+                <h3>KCM College, Bangalore</h3>
+              </div>
+            </div>
+
+            <!-- College 12 -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://images.shiksha.com/mediadata/images/1507374080php7Y15dy.jpeg"
+                  alt="GL Bajaj"
+                />
+              </div>
+              <div class="college-info">
+                <h3>GL Bajaj</h3>
+              </div>
+            </div>
+
+            <!-- Duplicate cards for seamless loop -->
+            <!-- College 1 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.dypiu.ac.in/images/about-us/about-us.jpg"
+                  alt="DY Patil University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>DY Patil University</h3>
+              </div>
+            </div>
+
+            <!-- College 2 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://cache.careers360.mobi/media/colleges/social-media/media-gallery/45777/2022/10/4/Campus%20Entrance%20of%20ACME%20Institute%20of%20Management%20Technology%20Bareilly_Campus-View.png"
+                  alt="ACME College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>ACME School of Management</h3>
+              </div>
+            </div>
+
+            <!-- College 3 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.searchurcollege.com/exam/admin/search/gallery/college/col_1009.png"
+                  alt="IMM College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Institute of Marketing & Management</h3>
+              </div>
+            </div>
+
+            <!-- College 4 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.iesonline.co.in/colleges-image/christ-university.jpg"
+                  alt="Christ University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Christ University</h3>
+              </div>
+            </div>
+
+            <!-- College 5 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://kcmcollege.com/wp-content/uploads/2022/04/karnataka-college-of-management-kcm-bangalore.webp"
+                  alt="KCM College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>KCM College of Education</h3>
+              </div>
+            </div>
+
+            <!-- College 6 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://urbanstudy.in/wp-content/uploads/2024/09/1701752855phpw9Dl6e.jpeg"
+                  alt="Universal Business School"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Universal Business School (UBS)</h3>
+              </div>
+            </div>
+
+            <!-- College 7 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://images.shiksha.com/mediadata/images/1728553744php4bDFzA.jpeg"
+                  alt="ITM Business School"
+                />
+              </div>
+              <div class="college-info">
+                <h3>ITM Business School</h3>
+              </div>
+            </div>
+
+            <!-- College 8 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://images.shiksha.com/mediadata/images/1490008918phpxF2wwg.jpeg"
+                  alt="Jaipuria Institute"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Jaipuria Institute of Management</h3>
+              </div>
+            </div>
+
+            <!-- College 9 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://www.galgotiasuniversity.edu.in/public/uploads/media/ZE6Pp0UjcqM3YePbTNhicYhR1rGh2DpcnSgKbFMH.webp"
+                  alt="Galgotias University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Galgotias University</h3>
+              </div>
+            </div>
+
+            <!-- College 10 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQO79lWtbFybQPInUB2LA5z-F1uyhOzdatbg&s"
+                  alt="Bennett University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Bennett University</h3>
+              </div>
+            </div>
+
+            <!-- College 11 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://kcmcollege.com/wp-content/uploads/2022/02/bangalore-university-500x300.jpg"
+                  alt="KCM College Bangalore"
+                />
+              </div>
+              <div class="college-info">
+                <h3>KCM College, Bangalore</h3>
+              </div>
+            </div>
+
+            <!-- College 12 Duplicate -->
+            <div class="college-card" onclick="openContactForm()">
+              <div class="college-image">
+                <img
+                  src="https://images.shiksha.com/mediadata/images/1507374080php7Y15dy.jpeg"
+                  alt="GL Bajaj"
+                />
+              </div>
+              <div class="college-info">
+                <h3>GL Bajaj</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lead Form Section -->
+      <section class="lead-form-section container">
+        <h2 class="section-title">Get Free MBA Counseling</h2>
+        <div class="lead-form-container">
+          <div class="form-description">
+            <h3>Ready to Start Your MBA Journey?</h3>
+            <p>
+              Fill out this quick form and our expert counselors will help you
+              find the perfect MBA/PGDM program that matches your career goals.
+            </p>
+            <ul class="benefits-list">
+              <li>✅ Free career counseling session</li>
+              <li>✅ Personalized college recommendations</li>
+              <li>✅ Application assistance</li>
+              <li>✅ Scholarship guidance</li>
+            </ul>
+          </div>
+          <form
+            class="lead-form"
+            id="leadForm"
+            onsubmit="handleLeadFormSubmit(event)"
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="leadName">Full Name *</label>
+                <input
+                  type="text"
+                  id="leadName"
+                  name="name"
+                  required
+                  placeholder="Enter your full name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="leadState">Your State *</label>
+                <select id="leadState" name="state" required>
+                  <option value="">Select Your State</option>
+                  <option value="Andhra Pradesh">Andhra Pradesh</option>
+                  <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                  <option value="Assam">Assam</option>
+                  <option value="Bihar">Bihar</option>
+                  <option value="Chhattisgarh">Chhattisgarh</option>
+                  <option value="Delhi">Delhi</option>
+                  <option value="Goa">Goa</option>
+                  <option value="Gujarat">Gujarat</option>
+                  <option value="Haryana">Haryana</option>
+                  <option value="Himachal Pradesh">Himachal Pradesh</option>
+                  <option value="Jharkhand">Jharkhand</option>
+                  <option value="Karnataka">Karnataka</option>
+                  <option value="Kerala">Kerala</option>
+                  <option value="Madhya Pradesh">Madhya Pradesh</option>
+                  <option value="Maharashtra">Maharashtra</option>
+                  <option value="Manipur">Manipur</option>
+                  <option value="Meghalaya">Meghalaya</option>
+                  <option value="Mizoram">Mizoram</option>
+                  <option value="Nagaland">Nagaland</option>
+                  <option value="Odisha">Odisha</option>
+                  <option value="Punjab">Punjab</option>
+                  <option value="Rajasthan">Rajasthan</option>
+                  <option value="Sikkim">Sikkim</option>
+                  <option value="Tamil Nadu">Tamil Nadu</option>
+                  <option value="Telangana">Telangana</option>
+                  <option value="Tripura">Tripura</option>
+                  <option value="Uttar Pradesh">Uttar Pradesh</option>
+                  <option value="Uttarakhand">Uttarakhand</option>
+                  <option value="West Bengal">West Bengal</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="leadEmail">Email Address *</label>
+                <input
+                  type="email"
+                  id="leadEmail"
+                  name="email"
+                  required
+                  placeholder="your.email@example.com"
+                />
+              </div>
+              <div class="form-group">
+                <label for="leadPhone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="leadPhone"
+                  name="phone"
+                  required
+                  placeholder="+91 XXXXX XXXXX"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="preferredState">Preferred State for Study *</label>
+              <select id="preferredState" name="preferredState" required>
+                <option value="">Select Preferred State</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                <option value="Assam">Assam</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Chhattisgarh">Chhattisgarh</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Goa">Goa</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                <option value="Jharkhand">Jharkhand</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Manipur">Manipur</option>
+                <option value="Meghalaya">Meghalaya</option>
+                <option value="Mizoram">Mizoram</option>
+                <option value="Nagaland">Nagaland</option>
+                <option value="Odisha">Odisha</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Sikkim">Sikkim</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Tripura">Tripura</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Uttarakhand">Uttarakhand</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Any">Any State (Open to relocate)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              Get Free Counseling
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact Form Modal -->
+    <div class="modal" id="contactModal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeContactForm()">&times;</span>
+        <h2 class="form-title">MBA/PGDM Admission Enquiry</h2>
+        <form id="admissionForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+
+          <div class="form-group">
+            <label for="qualification">Highest Qualification *</label>
+            <select id="qualification" name="qualification" required>
+              <option value="">Select Qualification</option>
+              <option value="graduation">Graduate</option>
+              <option value="postgraduate">Post Graduate</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="workExperience">Work Experience</label>
+            <select id="workExperience" name="workExperience">
+              <option value="">Select Experience</option>
+              <option value="fresher">Fresher</option>
+              <option value="1-2">1-2 Years</option>
+              <option value="3-5">3-5 Years</option>
+              <option value="5+">5+ Years</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="preferredCourse">Preferred Course *</label>
+            <select id="preferredCourse" name="preferredCourse" required>
+              <option value="">Select Course</option>
+              <option value="mba">MBA</option>
+              <option value="pgdm">PGDM</option>
+              <option value="executive-mba">Executive MBA</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="city">Preferred City</label>
+            <input
+              type="text"
+              id="city"
+              name="city"
+              placeholder="e.g., Delhi, Mumbai, Bangalore"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Information</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Any specific requirements or questions..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
